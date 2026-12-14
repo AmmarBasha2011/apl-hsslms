@@ -1,0 +1,20 @@
+{
+  "name": "hsslms",
+  "package": "hsslms",
+  "version": "1.0.0",
+  "title": "مكتبة hsslms للغة APL",
+  "description": "مكتبة hsslms للغة APL. كلمات عربية للغة APL تلف حزمة hsslms.",
+  "entry": "hsslms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hsslms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hsslms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hsslms"
+}
